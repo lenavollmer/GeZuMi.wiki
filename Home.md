@@ -1,0 +1,1 @@
+Weekly Meetings: Wednesday 16:30 https://htw-berlin.zoom.us/j/99906798851
