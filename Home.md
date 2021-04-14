@@ -4,6 +4,11 @@ Wednesday 16:30 https://htw-berlin.zoom.us/j/99906798851 (Planning + Review)
 
 In addition, we also meet for coding sessions etc. on Saturday and whenever we feel like it.
 
+
+### Important Links and Resources
+
+[Miro Board](https://miro.com/app/board/o9J_lKYU_8U=/)
+
 ### Teams (tbd)
 
 **Networking/Bluetooth Team:** Samuel, Flo
