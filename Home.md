@@ -1,1 +1,18 @@
-Weekly Meetings: Wednesday 16:30 https://htw-berlin.zoom.us/j/99906798851
+### Weekly Meeting
+
+Wednesday 16:30 https://htw-berlin.zoom.us/j/99906798851 (Planning + Review)
+
+In addition, we also meet for coding sessions etc. on Saturday and whenever we feel like it.
+
+### Teams (tbd)
+
+**Networking/Bluetooth Team:** Samuel, Flo
+
+**General App Development ("Frontend"):** Lena, Alain, David
+
+### Milestones (tbd)
+
+1. Two devices can connect via bluetooth and display the distance between them
+2. Multiple devices can connect (this may be used to increase the accuracy?)
+3. A minimal version of a game in which players try to recreate geometric shapes
+4. Gamification: The game is fun to play and ready for the showtime
