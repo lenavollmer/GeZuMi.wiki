@@ -7,7 +7,7 @@ In addition, we also meet for coding sessions etc. on Saturday and whenever we f
 
 ### Important Links and Resources
 
-[Miro Board](https://miro.com/app/board/o9J_lKYU_8U=/)
+[Miro Board](https://miro.com/app/board/o9J_ktTZ26w=/)
 
 ### Teams (tbd)
 
