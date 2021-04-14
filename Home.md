@@ -11,7 +11,7 @@ In addition, we also meet for coding sessions etc. on Saturday and whenever we f
 
 ### Teams (tbd)
 
-**Networking/Bluetooth Team:** Samuel, Flo
+**Networking/Bluetooth:** Samuel, Flo
 
 **General App Development ("Frontend"):** Lena, Alain, David
 
