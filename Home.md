@@ -13,9 +13,9 @@ In addition, we also meet for coding sessions etc. on Saturday and whenever we f
 
 **Networking/Bluetooth:** Samuel, Flo
 
-**General App Development ("Frontend"):** Lena, Alain
+**General App Development ("Frontend"):** Lena, Alain, David
 
-**Everything Math related:** David
+**Everything Math related:** Flo
 
 ### Milestones (tbd)
 
