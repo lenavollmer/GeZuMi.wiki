@@ -15,7 +15,7 @@ In addition, we also meet for coding sessions etc. on Saturday and whenever we f
 
 **General App Development ("Frontend"):** Lena, Alain, David
 
-**Everything Math related:** Flo
+**Everything Math related:** Flo, David, Alain
 
 ### Milestones (tbd)
 
