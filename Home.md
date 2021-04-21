@@ -9,15 +9,15 @@ In addition, we also meet for coding sessions etc. on Saturday and whenever we f
 
 [Miro Board](https://miro.com/app/board/o9J_ktTZ26w=/)
 
-### Teams (tbd)
+### Teams
 
 **Networking/Bluetooth:** Samuel, Flo
 
 **General App Development ("Frontend"):** Lena, Alain, David
 
-**Everything Math related:** Alain, Lena, David,
+**Everything Math related:** Alain, Lena, David...
 
-### Milestones (tbd)
+### Milestones
 
 1. Two devices can connect via bluetooth and display the distance between them
 2. Multiple devices can connect (this may be used to increase the accuracy?)
