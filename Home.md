@@ -8,6 +8,7 @@ In addition, we also meet for coding sessions etc. on Saturday and whenever we f
 ### Important Links and Resources
 
 [Miro Board](https://miro.com/app/board/o9J_ktTZ26w=/)
+[Bluetooth Google Doc](https://docs.google.com/document/d/1yn0hZpDMGFEIPLyt-TJP7hjhiFnDRbjAYmdxYIjaX04/edit#)
 
 ### Teams
 
