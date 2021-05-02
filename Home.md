@@ -26,3 +26,14 @@ In addition, we also meet for coding sessions etc. on Saturday and whenever we f
 3. A minimal version of a game in which players try to recreate geometric shapes
 4. Gamification: The game is fun to play and ready for the showtime
 5. Showtime Prep
+
+
+### Coding Conventions
+
+Resource IDs
+* prefixed with element name, e.g. TextView -> text_
+* lower case and underscore separation
+* https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md
+
+Properties:
+* private properties start with _
