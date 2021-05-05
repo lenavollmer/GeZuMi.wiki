@@ -11,6 +11,8 @@ In addition, we also meet for coding sessions etc. on Saturday and whenever we f
 
 [Bluetooth Google Doc](https://docs.google.com/document/d/1yn0hZpDMGFEIPLyt-TJP7hjhiFnDRbjAYmdxYIjaX04/edit#)
 
+[Linechart (Datawrapper)](https://app.datawrapper.de/chart/EUDNg/visualize#annotate)
+
 ### Teams
 
 **Networking/Bluetooth:** Samuel, Flo
