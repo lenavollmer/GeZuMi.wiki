@@ -15,7 +15,9 @@ In addition, we also meet for coding sessions etc. on Saturday and whenever we f
 
 [Accuracy line chart (Datawrapper)](https://app.datawrapper.de/chart/EUDNg/visualize#annotate)
 
-[Distance Calc Playground](https://pl.kotl.in/7v7bGo4fj)
+[Accuracy Playground](https://pl.kotl.in/7v7bGo4fj)
+
+[Distance Matrix to Positions](https://jsfiddle.net/4x90hebg/)
 
 ### Teams
 
