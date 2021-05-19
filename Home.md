@@ -33,7 +33,7 @@ In addition, we also meet for coding sessions etc. on Saturday and whenever we f
 2. Multiple devices can connect (this may be used to increase the accuracy?)
 3. A minimal version of a game in which players try to recreate geometric shapes
 4. Gamification: The game is fun to play and ready for the showtime
-5. Showtime Prep
+5. Showtime Prep (Showtime 16.07.)
 
 
 ### Coding Conventions
