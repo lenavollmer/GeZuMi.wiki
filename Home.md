@@ -17,7 +17,7 @@ In addition, we also meet for coding sessions etc. on Saturday and whenever we f
 
 [Accuracy Playground](https://pl.kotl.in/7v7bGo4fj)
 
-[Distance Matrix to Positions](https://jsfiddle.net/Lcq7auf0/4/)
+[Distance Matrix to Positions](https://pl.kotl.in/9E9wTG32l)
 
 ### Teams
 
