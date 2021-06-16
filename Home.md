@@ -7,6 +7,8 @@ In addition, we also meet for coding sessions etc. on Saturday and whenever we f
 
 ### Important Links and Resources
 
+[Video Script](https://docs.google.com/document/d/11InpvhJvewGeW_IdtWb5K_-abt-mhMB0bc7TCxKrZbc/edit?usp=sharing)
+
 [Miro Board](https://miro.com/app/board/o9J_ktTZ26w=/)
 
 [Sequence Diagram](https://app.diagrams.net/#G1Lf1T8nLR3asCOyeXg0gvGD6iC_6WYra7)
