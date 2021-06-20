@@ -11,6 +11,8 @@ In addition, we also meet for coding sessions etc. on Saturday and whenever we f
 
 [Miro Board](https://miro.com/app/board/o9J_ktTZ26w=/)
 
+[Figma](https://www.figma.com/file/YKpqh6h99XS1iGf10LWw2G/Gezumi?node-id=0%3A1)
+
 [Sequence Diagram](https://app.diagrams.net/#G1Lf1T8nLR3asCOyeXg0gvGD6iC_6WYra7)
 
 [Bluetooth Google Doc](https://docs.google.com/document/d/1yn0hZpDMGFEIPLyt-TJP7hjhiFnDRbjAYmdxYIjaX04/edit#)
