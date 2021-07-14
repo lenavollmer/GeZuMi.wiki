@@ -23,6 +23,8 @@ In addition, we also meet for coding sessions etc. on Saturday and whenever we f
 
 [Distance Matrix to Positions](https://pl.kotl.in/9E9wTG32l)
 
+[Showtime Slides](https://docs.google.com/presentation/d/1qfTGseNXfTqHN8KMyL4uPuK_hNK56QBbkuRVNU3UiHc/edit#slide=id.ge2eba5b2dc_1_30)
+
 ### Teams
 
 **Networking/Bluetooth:** Samuel, Flo
